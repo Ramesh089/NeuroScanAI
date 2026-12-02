@@ -60,10 +60,9 @@ dist/
 *.log
 
 
-# Brain MRI Dataset
-datasets/g
 
 
 
-# Brain MRI Dataset
+
+# Brain MRI Datasetssssss
 datasets/
