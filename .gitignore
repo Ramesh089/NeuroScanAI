@@ -58,3 +58,7 @@ dist/
 
 # Logs
 *.log
+
+
+# Brain MRI Dataset
+datasets/g
