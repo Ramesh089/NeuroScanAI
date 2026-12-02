@@ -60,7 +60,8 @@ dist/
 *.log
 
 
-
+# processed data 
+processed_data/
 
 
 
